@@ -1,0 +1,33 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "L40S",
+  "run_mode": "endpoint",
+  "num_assets": 10,
+  "latencies_s": [
+    6.753,
+    2.847,
+    3.022,
+    2.939,
+    2.899,
+    2.858,
+    2.902,
+    2.864,
+    2.881,
+    2.977
+  ],
+  "median_s": 2.9005,
+  "startup_plus_load_min": 13,
+  "price_per_hour_usd": 0.75,
+  "files": [
+    "page-01.png",
+    "page-02.png",
+    "page-03.png",
+    "page-04.png",
+    "page-05.png",
+    "page-06.png",
+    "page-07.png",
+    "page-08.png",
+    "page-09.png",
+    "page-10.png"
+  ]
+}
